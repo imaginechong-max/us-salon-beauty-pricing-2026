@@ -1,0 +1,800 @@
+{
+  "dataset": "us-salon-beauty-pricing-2026",
+  "updated": "2026-12",
+  "baselineYear": 2026,
+  "currency": "USD",
+  "metroCount": 38,
+  "serviceCount": 15,
+  "cityTierMultipliers": {
+    "tier3": {
+      "label": "Small town or suburb",
+      "optionLabel": "Small town",
+      "shortLabel": "Tier 3 · Small town",
+      "multiplier": 0.8
+    },
+    "tier2": {
+      "label": "Mid-size U.S. city",
+      "optionLabel": "Mid-size city",
+      "shortLabel": "Tier 2 · U.S. baseline",
+      "multiplier": 1
+    },
+    "tier1": {
+      "label": "Major metro",
+      "optionLabel": "Major metro",
+      "shortLabel": "Tier 1 · Major metro",
+      "multiplier": 1.35
+    }
+  },
+  "metros": [
+    {
+      "id": "new-york",
+      "city": "New York City",
+      "region": "NY",
+      "tier": "tier1"
+    },
+    {
+      "id": "los-angeles",
+      "city": "Los Angeles",
+      "region": "CA",
+      "tier": "tier1"
+    },
+    {
+      "id": "san-francisco",
+      "city": "San Francisco",
+      "region": "CA",
+      "tier": "tier1"
+    },
+    {
+      "id": "miami",
+      "city": "Miami",
+      "region": "FL",
+      "tier": "tier1"
+    },
+    {
+      "id": "seattle",
+      "city": "Seattle",
+      "region": "WA",
+      "tier": "tier1"
+    },
+    {
+      "id": "boston",
+      "city": "Boston",
+      "region": "MA",
+      "tier": "tier1"
+    },
+    {
+      "id": "washington",
+      "city": "Washington",
+      "region": "DC",
+      "tier": "tier1"
+    },
+    {
+      "id": "chicago",
+      "city": "Chicago",
+      "region": "IL",
+      "tier": "tier1"
+    },
+    {
+      "id": "san-jose",
+      "city": "San Jose",
+      "region": "CA",
+      "tier": "tier1"
+    },
+    {
+      "id": "san-diego",
+      "city": "San Diego",
+      "region": "CA",
+      "tier": "tier1"
+    },
+    {
+      "id": "austin",
+      "city": "Austin",
+      "region": "TX",
+      "tier": "tier2"
+    },
+    {
+      "id": "dallas",
+      "city": "Dallas",
+      "region": "TX",
+      "tier": "tier2"
+    },
+    {
+      "id": "houston",
+      "city": "Houston",
+      "region": "TX",
+      "tier": "tier2"
+    },
+    {
+      "id": "denver",
+      "city": "Denver",
+      "region": "CO",
+      "tier": "tier2"
+    },
+    {
+      "id": "atlanta",
+      "city": "Atlanta",
+      "region": "GA",
+      "tier": "tier2"
+    },
+    {
+      "id": "phoenix",
+      "city": "Phoenix",
+      "region": "AZ",
+      "tier": "tier2"
+    },
+    {
+      "id": "nashville",
+      "city": "Nashville",
+      "region": "TN",
+      "tier": "tier2"
+    },
+    {
+      "id": "portland",
+      "city": "Portland",
+      "region": "OR",
+      "tier": "tier2"
+    },
+    {
+      "id": "minneapolis",
+      "city": "Minneapolis",
+      "region": "MN",
+      "tier": "tier2"
+    },
+    {
+      "id": "philadelphia",
+      "city": "Philadelphia",
+      "region": "PA",
+      "tier": "tier2"
+    },
+    {
+      "id": "charlotte",
+      "city": "Charlotte",
+      "region": "NC",
+      "tier": "tier2"
+    },
+    {
+      "id": "orlando",
+      "city": "Orlando",
+      "region": "FL",
+      "tier": "tier2"
+    },
+    {
+      "id": "las-vegas",
+      "city": "Las Vegas",
+      "region": "NV",
+      "tier": "tier2"
+    },
+    {
+      "id": "detroit",
+      "city": "Detroit",
+      "region": "MI",
+      "tier": "tier2"
+    },
+    {
+      "id": "san-antonio",
+      "city": "San Antonio",
+      "region": "TX",
+      "tier": "tier2"
+    },
+    {
+      "id": "tampa",
+      "city": "Tampa",
+      "region": "FL",
+      "tier": "tier2"
+    },
+    {
+      "id": "sacramento",
+      "city": "Sacramento",
+      "region": "CA",
+      "tier": "tier2"
+    },
+    {
+      "id": "baltimore",
+      "city": "Baltimore",
+      "region": "MD",
+      "tier": "tier2"
+    },
+    {
+      "id": "kansas-city",
+      "city": "Kansas City",
+      "region": "MO",
+      "tier": "tier2"
+    },
+    {
+      "id": "columbus",
+      "city": "Columbus",
+      "region": "OH",
+      "tier": "tier2"
+    },
+    {
+      "id": "indianapolis",
+      "city": "Indianapolis",
+      "region": "IN",
+      "tier": "tier2"
+    },
+    {
+      "id": "pittsburgh",
+      "city": "Pittsburgh",
+      "region": "PA",
+      "tier": "tier2"
+    },
+    {
+      "id": "salt-lake-city",
+      "city": "Salt Lake City",
+      "region": "UT",
+      "tier": "tier2"
+    },
+    {
+      "id": "raleigh",
+      "city": "Raleigh",
+      "region": "NC",
+      "tier": "tier2"
+    },
+    {
+      "id": "cleveland",
+      "city": "Cleveland",
+      "region": "OH",
+      "tier": "tier2"
+    },
+    {
+      "id": "boise",
+      "city": "Boise",
+      "region": "ID",
+      "tier": "tier3"
+    },
+    {
+      "id": "des-moines",
+      "city": "Des Moines",
+      "region": "IA",
+      "tier": "tier3"
+    },
+    {
+      "id": "grand-rapids",
+      "city": "Grand Rapids",
+      "region": "MI",
+      "tier": "tier3"
+    }
+  ],
+  "services": [
+    {
+      "slug": "brazilian-wax-cost",
+      "serviceName": "Brazilian Wax",
+      "category": "waxing-tanning",
+      "defaultFrequencyWeeks": 5,
+      "defaultTipPercent": 20,
+      "maintenanceMidUsd": null,
+      "tiers": [
+        {
+          "tierKey": "basic",
+          "tierLabel": "Bikini line",
+          "lowUsd": 30,
+          "midUsd": 40,
+          "highUsd": 55
+        },
+        {
+          "tierKey": "standard",
+          "tierLabel": "Full Brazilian",
+          "lowUsd": 55,
+          "midUsd": 70,
+          "highUsd": 95
+        },
+        {
+          "tierKey": "luxury",
+          "tierLabel": "Premium Brazilian",
+          "lowUsd": 85,
+          "midUsd": 105,
+          "highUsd": 130
+        }
+      ]
+    },
+    {
+      "slug": "spray-tan-cost",
+      "serviceName": "Spray Tan",
+      "category": "waxing-tanning",
+      "defaultFrequencyWeeks": 4,
+      "defaultTipPercent": 20,
+      "maintenanceMidUsd": null,
+      "tiers": [
+        {
+          "tierKey": "basic",
+          "tierLabel": "Automated booth",
+          "lowUsd": 25,
+          "midUsd": 35,
+          "highUsd": 50
+        },
+        {
+          "tierKey": "standard",
+          "tierLabel": "Studio airbrush",
+          "lowUsd": 45,
+          "midUsd": 65,
+          "highUsd": 85
+        },
+        {
+          "tierKey": "luxury",
+          "tierLabel": "Mobile airbrush",
+          "lowUsd": 80,
+          "midUsd": 110,
+          "highUsd": 160
+        }
+      ]
+    },
+    {
+      "slug": "eyebrow-waxing-cost",
+      "serviceName": "Eyebrow Waxing",
+      "category": "waxing-tanning",
+      "defaultFrequencyWeeks": 4,
+      "defaultTipPercent": 20,
+      "maintenanceMidUsd": null,
+      "tiers": [
+        {
+          "tierKey": "basic",
+          "tierLabel": "Brow cleanup",
+          "lowUsd": 12,
+          "midUsd": 20,
+          "highUsd": 28
+        },
+        {
+          "tierKey": "standard",
+          "tierLabel": "Brow wax and shaping",
+          "lowUsd": 20,
+          "midUsd": 27,
+          "highUsd": 37
+        },
+        {
+          "tierKey": "luxury",
+          "tierLabel": "Shaping and tint",
+          "lowUsd": 36,
+          "midUsd": 48,
+          "highUsd": 65
+        }
+      ]
+    },
+    {
+      "slug": "nail-salon-prices",
+      "serviceName": "Nail Salon",
+      "category": "nails",
+      "defaultFrequencyWeeks": 3,
+      "defaultTipPercent": 20,
+      "maintenanceMidUsd": null,
+      "tiers": [
+        {
+          "tierKey": "basic",
+          "tierLabel": "Classic manicure",
+          "lowUsd": 18,
+          "midUsd": 25,
+          "highUsd": 35
+        },
+        {
+          "tierKey": "standard",
+          "tierLabel": "Gel manicure",
+          "lowUsd": 30,
+          "midUsd": 42,
+          "highUsd": 58
+        },
+        {
+          "tierKey": "luxury",
+          "tierLabel": "Premium nail visit",
+          "lowUsd": 50,
+          "midUsd": 65,
+          "highUsd": 95
+        }
+      ]
+    },
+    {
+      "slug": "gel-manicure-cost",
+      "serviceName": "Gel Manicure",
+      "category": "nails",
+      "defaultFrequencyWeeks": 3,
+      "defaultTipPercent": 20,
+      "maintenanceMidUsd": null,
+      "tiers": [
+        {
+          "tierKey": "basic",
+          "tierLabel": "Gel color",
+          "lowUsd": 27,
+          "midUsd": 35,
+          "highUsd": 45
+        },
+        {
+          "tierKey": "standard",
+          "tierLabel": "Gel manicure",
+          "lowUsd": 35,
+          "midUsd": 45,
+          "highUsd": 60
+        },
+        {
+          "tierKey": "luxury",
+          "tierLabel": "Detailed gel manicure",
+          "lowUsd": 55,
+          "midUsd": 72,
+          "highUsd": 100
+        }
+      ]
+    },
+    {
+      "slug": "acrylic-nails-cost",
+      "serviceName": "Acrylic Nails",
+      "category": "nails",
+      "defaultFrequencyWeeks": 3,
+      "defaultTipPercent": 20,
+      "maintenanceMidUsd": 45,
+      "tiers": [
+        {
+          "tierKey": "basic",
+          "tierLabel": "Short acrylic full set",
+          "lowUsd": 42,
+          "midUsd": 52,
+          "highUsd": 65
+        },
+        {
+          "tierKey": "standard",
+          "tierLabel": "Acrylic set with gel",
+          "lowUsd": 55,
+          "midUsd": 68,
+          "highUsd": 88
+        },
+        {
+          "tierKey": "luxury",
+          "tierLabel": "Sculpted or detailed acrylic",
+          "lowUsd": 78,
+          "midUsd": 100,
+          "highUsd": 145
+        }
+      ]
+    },
+    {
+      "slug": "pedicure-cost",
+      "serviceName": "Pedicure",
+      "category": "nails",
+      "defaultFrequencyWeeks": 5,
+      "defaultTipPercent": 20,
+      "maintenanceMidUsd": null,
+      "tiers": [
+        {
+          "tierKey": "basic",
+          "tierLabel": "Classic pedicure",
+          "lowUsd": 25,
+          "midUsd": 35,
+          "highUsd": 45
+        },
+        {
+          "tierKey": "standard",
+          "tierLabel": "Gel pedicure",
+          "lowUsd": 40,
+          "midUsd": 55,
+          "highUsd": 70
+        },
+        {
+          "tierKey": "luxury",
+          "tierLabel": "Spa pedicure",
+          "lowUsd": 55,
+          "midUsd": 73,
+          "highUsd": 100
+        }
+      ]
+    },
+    {
+      "slug": "gel-x-nails-cost",
+      "serviceName": "Gel-X Nails",
+      "category": "nails",
+      "defaultFrequencyWeeks": 3,
+      "defaultTipPercent": 20,
+      "maintenanceMidUsd": null,
+      "tiers": [
+        {
+          "tierKey": "basic",
+          "tierLabel": "Short Gel-X set",
+          "lowUsd": 50,
+          "midUsd": 63,
+          "highUsd": 75
+        },
+        {
+          "tierKey": "standard",
+          "tierLabel": "Standard Gel-X set",
+          "lowUsd": 65,
+          "midUsd": 80,
+          "highUsd": 100
+        },
+        {
+          "tierKey": "luxury",
+          "tierLabel": "Custom Gel-X set",
+          "lowUsd": 90,
+          "midUsd": 115,
+          "highUsd": 155
+        }
+      ]
+    },
+    {
+      "slug": "dip-powder-nails-cost",
+      "serviceName": "Dip Powder Nails",
+      "category": "nails",
+      "defaultFrequencyWeeks": 3,
+      "defaultTipPercent": 20,
+      "maintenanceMidUsd": null,
+      "tiers": [
+        {
+          "tierKey": "basic",
+          "tierLabel": "Dip on natural nails",
+          "lowUsd": 36,
+          "midUsd": 45,
+          "highUsd": 55
+        },
+        {
+          "tierKey": "standard",
+          "tierLabel": "Dip manicure",
+          "lowUsd": 45,
+          "midUsd": 55,
+          "highUsd": 70
+        },
+        {
+          "tierKey": "luxury",
+          "tierLabel": "Dip with tips or design",
+          "lowUsd": 60,
+          "midUsd": 75,
+          "highUsd": 100
+        }
+      ]
+    },
+    {
+      "slug": "lash-extensions-cost",
+      "serviceName": "Lash Extensions",
+      "category": "lashes-hair",
+      "defaultFrequencyWeeks": 3,
+      "defaultTipPercent": 20,
+      "maintenanceMidUsd": 78,
+      "tiers": [
+        {
+          "tierKey": "basic",
+          "tierLabel": "Classic full set",
+          "lowUsd": 105,
+          "midUsd": 145,
+          "highUsd": 185
+        },
+        {
+          "tierKey": "standard",
+          "tierLabel": "Hybrid full set",
+          "lowUsd": 145,
+          "midUsd": 180,
+          "highUsd": 230
+        },
+        {
+          "tierKey": "luxury",
+          "tierLabel": "Volume full set",
+          "lowUsd": 185,
+          "midUsd": 235,
+          "highUsd": 320
+        }
+      ]
+    },
+    {
+      "slug": "lash-lift-cost",
+      "serviceName": "Lash Lift",
+      "category": "lashes-hair",
+      "defaultFrequencyWeeks": 8,
+      "defaultTipPercent": 20,
+      "maintenanceMidUsd": null,
+      "tiers": [
+        {
+          "tierKey": "basic",
+          "tierLabel": "Lift only",
+          "lowUsd": 60,
+          "midUsd": 78,
+          "highUsd": 100
+        },
+        {
+          "tierKey": "standard",
+          "tierLabel": "Lift and tint",
+          "lowUsd": 85,
+          "midUsd": 105,
+          "highUsd": 125
+        },
+        {
+          "tierKey": "luxury",
+          "tierLabel": "Custom lift and tint",
+          "lowUsd": 105,
+          "midUsd": 135,
+          "highUsd": 170
+        }
+      ]
+    },
+    {
+      "slug": "keratin-treatment-cost",
+      "serviceName": "Keratin Treatment",
+      "category": "lashes-hair",
+      "defaultFrequencyWeeks": 17,
+      "defaultTipPercent": 20,
+      "maintenanceMidUsd": null,
+      "tiers": [
+        {
+          "tierKey": "basic",
+          "tierLabel": "Express smoothing",
+          "lowUsd": 125,
+          "midUsd": 175,
+          "highUsd": 250
+        },
+        {
+          "tierKey": "standard",
+          "tierLabel": "Full keratin service",
+          "lowUsd": 235,
+          "midUsd": 335,
+          "highUsd": 410
+        },
+        {
+          "tierKey": "luxury",
+          "tierLabel": "Long or dense hair service",
+          "lowUsd": 340,
+          "midUsd": 420,
+          "highUsd": 600
+        }
+      ]
+    },
+    {
+      "slug": "microblading-cost",
+      "serviceName": "Microblading",
+      "category": "lashes-hair",
+      "defaultFrequencyWeeks": 52,
+      "defaultTipPercent": 20,
+      "maintenanceMidUsd": 145,
+      "tiers": [
+        {
+          "tierKey": "basic",
+          "tierLabel": "Initial brow session",
+          "lowUsd": 275,
+          "midUsd": 375,
+          "highUsd": 500
+        },
+        {
+          "tierKey": "standard",
+          "tierLabel": "Initial session with mapping",
+          "lowUsd": 400,
+          "midUsd": 525,
+          "highUsd": 675
+        },
+        {
+          "tierKey": "luxury",
+          "tierLabel": "Advanced brow session",
+          "lowUsd": 550,
+          "midUsd": 720,
+          "highUsd": 950
+        }
+      ]
+    },
+    {
+      "slug": "balayage-cost",
+      "serviceName": "Balayage",
+      "category": "lashes-hair",
+      "defaultFrequencyWeeks": 12,
+      "defaultTipPercent": 20,
+      "maintenanceMidUsd": null,
+      "tiers": [
+        {
+          "tierKey": "basic",
+          "tierLabel": "Face-framing balayage",
+          "lowUsd": 90,
+          "midUsd": 125,
+          "highUsd": 160
+        },
+        {
+          "tierKey": "standard",
+          "tierLabel": "Partial balayage",
+          "lowUsd": 145,
+          "midUsd": 190,
+          "highUsd": 250
+        },
+        {
+          "tierKey": "luxury",
+          "tierLabel": "Full balayage",
+          "lowUsd": 215,
+          "midUsd": 285,
+          "highUsd": 420
+        }
+      ]
+    },
+    {
+      "slug": "hair-dye-cost-at-salon",
+      "serviceName": "Salon Hair Dye",
+      "category": "lashes-hair",
+      "defaultFrequencyWeeks": 7,
+      "defaultTipPercent": 20,
+      "maintenanceMidUsd": null,
+      "tiers": [
+        {
+          "tierKey": "basic",
+          "tierLabel": "Root retouch",
+          "lowUsd": 55,
+          "midUsd": 83,
+          "highUsd": 110
+        },
+        {
+          "tierKey": "standard",
+          "tierLabel": "Single-process all-over color",
+          "lowUsd": 80,
+          "midUsd": 117,
+          "highUsd": 160
+        },
+        {
+          "tierKey": "luxury",
+          "tierLabel": "Multi-process color",
+          "lowUsd": 145,
+          "midUsd": 210,
+          "highUsd": 360
+        }
+      ]
+    }
+  ],
+  "publishedMenuReferences": [
+    {
+      "name": "European Wax Center, West Palm Beach",
+      "url": "https://locations.waxcenter.com/fl/westpalmbeach/west-palm-beach-0450.html",
+      "note": "The published everyday Brazilian price is $68. Membership/pass prices are kept separate."
+    },
+    {
+      "name": "Eau Palm Beach spa menu",
+      "url": "https://eau-palm-beach-apos.s3.amazonaws.com/attachments/ckvl38olk021l0myuro4ahfz0-eauspa-menu-spreads-digital-1.pdf",
+      "note": "The menu lists Brazilian bikini at $125 and a partial option at $75."
+    },
+    {
+      "name": "King & Queen Nails, Phoenix",
+      "url": "https://www.kqnailsspa.com/prices",
+      "note": "Published starting prices include classic $20, gel $35, acrylic $50 and dip $45. Pedicures span $30–$70."
+    },
+    {
+      "name": "Posh Nail Spa, Durham",
+      "url": "https://poshnailspaofdurham.com/service",
+      "note": "The menu lists Gel-X from $65 and acrylic fills with gel polish from $45."
+    },
+    {
+      "name": "Pleasant Nails, Grand Rapids",
+      "url": "https://www.pleasantnails.com/services",
+      "note": "The menu lists Shellac at $35 and full sets from $50."
+    },
+    {
+      "name": "Lakeland Lash & Brow Studio",
+      "url": "https://lakelandlashandbrow.com/services/",
+      "note": "Published extensions start at $130. A lash lift starts at $95."
+    },
+    {
+      "name": "The Aesthetic Standard & Co.",
+      "url": "https://www.theaestheticstandardandco.com/services/menu",
+      "note": "Published classic set $179, lash lift $100, with tint $115, hybrid brow tint $30."
+    },
+    {
+      "name": "Blooming Nail & Spa, Tiburon",
+      "url": "https://bloomingnailandspa.com/wp-content/uploads/2024/05/Tiburon-Menu-3.pdf",
+      "note": "The menu lists microblading at $750 with an included first touch-up. Classic/hybrid/volume lash fills have separate prices."
+    },
+    {
+      "name": "Red Chair Salon, Scottsdale",
+      "url": "https://redchairsalon.net/services",
+      "note": "Separate root color, partial balayage and added color/product line items."
+    },
+    {
+      "name": "Downtown Refinery stylist menu",
+      "url": "https://www.downtownrefinery.com/uploads/9/9/6/1/99614754/amy_updated_prices_2025.pdf",
+      "note": "Published balayage from $220 and keratin from $365, with length and density adjustments."
+    },
+    {
+      "name": "Mitchell’s Salon and Day Spa menu",
+      "url": "https://mitchellssalon.com/wp-content/uploads/2024/06/Mitchells_PricingGuide_LytlePark_.pdf",
+      "note": "Service menu separates an express keratin option and longer smoothing treatments."
+    },
+    {
+      "name": "Salon Nevieve, Mystic",
+      "url": "https://salonnevievemystic.com/pricing",
+      "note": "The menu lists a $55 custom tan, $70 rapid tan and $22+ eyebrow waxing."
+    },
+    {
+      "name": "Beach House Tanning",
+      "url": "https://www.bhtan.com/mystic-tan-pricing",
+      "note": "Public menu for automated booth sessions."
+    },
+    {
+      "name": "Salon Nevieve, Mystic",
+      "url": "https://salonnevievemystic.com/pricing",
+      "note": "Root retouch starts at $90, express keratin at $250, and full smoothing at $350."
+    }
+  ],
+  "disclaimer": "Consumer price planning reference compiled from publicly published 2025-2026 U.S. salon menus. Actual walk-in pricing varies by stylist level, hair/nail complexity, add-ons, tax, and tip. Not financial advice.",
+  "source": "https://glowsavings.com",
+  "contact": "contact@glowsavings.com"
+}
